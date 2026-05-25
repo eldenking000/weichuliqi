@@ -1,0 +1,6 @@
+..\Core\Src\encoder.c:17:6:Encoder_Init	16	static
+..\Core\Src\encoder.c:45:6:Encoder_Update	40	static
+..\Core\Src\encoder.c:116:16:Encoder_GetState	24	static
+..\Core\Src\encoder.c:121:6:Encoder_Reset	4	static
+..\Core\Src\encoder.c:145:6:Encoder_GetSpeed	24	static
+..\Core\Src\encoder.c:154:6:Encoder_GetRobotMotion	16	static

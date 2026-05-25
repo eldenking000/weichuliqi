@@ -1,0 +1,14 @@
+..\Core\Src\bluetooth.c:31:13:Bluetooth_IsImmediateFixedCommand	48	static
+..\Core\Src\bluetooth.c:56:13:Bluetooth_ParseImmediateSingleByte	16	static
+..\Core\Src\bluetooth.c:90:13:Bluetooth_NormalizeLine	32	static
+..\Core\Src\bluetooth.c:111:13:Bluetooth_QueueCommand	16	static
+..\Core\Src\bluetooth.c:119:13:Bluetooth_QueueCommandWithStr	24	static
+..\Core\Src\bluetooth.c:139:13:Bluetooth_ParseLine	64	static
+..\Core\Src\bluetooth.c:250:13:Bluetooth_ParseByte	24	static
+..\Core\Src\bluetooth.c:305:6:Bluetooth_Init	16	static
+..\Core\Src\bluetooth.c:316:6:Bluetooth_OnRxCplt	16	static
+..\Core\Src\bluetooth.c:327:6:Bluetooth_OnError	32	static
+..\Core\Src\bluetooth.c:341:6:Bluetooth_GetCommand	24	static,ignoring_inline_asm
+..\Core\Src\bluetooth.c:371:6:Bluetooth_SendLine	24	static
+..\Core\Src\bluetooth.c:381:6:Bluetooth_SendTelemetry	512	static
+..\Core\Src\bluetooth.c:422:6:Bluetooth_SendMap	328	static

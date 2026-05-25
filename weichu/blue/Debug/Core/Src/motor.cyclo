@@ -1,0 +1,9 @@
+..\Core\Src\motor.c:11:17:Motor_AbsClamp	2
+..\Core\Src\motor.c:21:10:Motor_ClampSpeed	1
+..\Core\Src\motor.c:26:6:Motor_Init	1
+..\Core\Src\motor.c:34:6:Motor_Forward	1
+..\Core\Src\motor.c:43:6:Motor_Backward	1
+..\Core\Src\motor.c:52:6:Motor_Left	1
+..\Core\Src\motor.c:61:6:Motor_Right	1
+..\Core\Src\motor.c:70:6:Motor_Stop	2
+..\Core\Src\motor.c:81:6:Motor_SetWheelPwm	10

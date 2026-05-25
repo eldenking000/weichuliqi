@@ -1,0 +1,6 @@
+..\Core\Src\encoder.c:17:6:Encoder_Init	1
+..\Core\Src\encoder.c:45:6:Encoder_Update	5
+..\Core\Src\encoder.c:116:16:Encoder_GetState	1
+..\Core\Src\encoder.c:121:6:Encoder_Reset	3
+..\Core\Src\encoder.c:145:6:Encoder_GetSpeed	5
+..\Core\Src\encoder.c:154:6:Encoder_GetRobotMotion	3

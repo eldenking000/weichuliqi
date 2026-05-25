@@ -1,0 +1,9 @@
+..\Core\Src\motor.c:11:17:Motor_AbsClamp	24	static
+..\Core\Src\motor.c:21:10:Motor_ClampSpeed	16	static
+..\Core\Src\motor.c:26:6:Motor_Init	16	static
+..\Core\Src\motor.c:34:6:Motor_Forward	16	static
+..\Core\Src\motor.c:43:6:Motor_Backward	16	static
+..\Core\Src\motor.c:52:6:Motor_Left	16	static
+..\Core\Src\motor.c:61:6:Motor_Right	16	static
+..\Core\Src\motor.c:70:6:Motor_Stop	8	static
+..\Core\Src\motor.c:81:6:Motor_SetWheelPwm	24	static

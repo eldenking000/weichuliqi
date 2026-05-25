@@ -1,0 +1,11 @@
+..\Core\Src\robot_state.c:11:21:fast_cos	3
+..\Core\Src\robot_state.c:22:21:fast_sin	3
+..\Core\Src\robot_state.c:33:6:RobotStatus_Init	1
+..\Core\Src\robot_state.c:84:13:RobotMode_ToString	10
+..\Core\Src\robot_state.c:101:13:NavState_ToString	8
+..\Core\Src\robot_state.c:116:13:SensorStatus_ToString	5
+..\Core\Src\robot_state.c:128:13:FaultType_ToString	12
+..\Core\Src\robot_state.c:147:6:RobotStatus_UpdateOdometry	4
+..\Core\Src\robot_state.c:182:6:RobotStatus_SetFault	2
+..\Core\Src\robot_state.c:191:6:RobotStatus_ClearFault	1
+..\Core\Src\robot_state.c:196:6:RobotStatus_HasActiveFault	1
